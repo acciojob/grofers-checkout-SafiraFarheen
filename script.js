@@ -13,7 +13,8 @@ const getSum = () => {
 	let table=document.querySelector("table");
 	let newRow=document.createElement("tr");
 	let totalCell=document.createElement("td");
-	totalCell.rowSpan=5;
+	totalCell.style.textAlign = "center";
+	totalCell.colSpan=2;
 	totalCell.textContent=total;
 
 	newRow.appendChild(totalCell);
